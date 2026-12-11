@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36211693/README.md)
 # Source scientific articles
 
 Place these six freely accessible scientific-article PDFs in this directory before running the notebook. Use these exact filenames for consistency with the saved example:
