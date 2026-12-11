@@ -1,0 +1,7 @@
+jupyterlab
+pymupdf
+pandas
+openpyxl
+torch
+transformers>=4.37
+json-repair

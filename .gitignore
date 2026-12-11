@@ -1,0 +1,14 @@
+# Python and Jupyter caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Locally downloaded source articles and generated output
+pdfs/*.pdf
+resultados.xlsx
